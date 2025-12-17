@@ -1,28 +1,39 @@
 
-// import './App.css'
+import './Landing.css'
 import Navbar from '../components/Navbar.jsx'
 import Button from '../components/Button.jsx'  
 import img from '../assets/heroimg.png'
 import img2 from '../assets/heroimg2.png'
+import img3 from '../assets/heroimg3.png'
 import BlogCard from '../components/Blogcard';
 import Footer from '../components/Footer.jsx';
 import ai from '../assets/robot.jpg';
 import gym from '../assets/gym.jpg';
 import car from '../assets/car.jpg';
+import img4 from '../assets/hero4.png';
 
 export default function Landing() {
 
   return (
     <>
-      <Navbar />
+      <Navbar/>
       <div className="hero">
-        <div>
+        <div className="hero-content">
         <h1 className='hero-heading'>Read and Publish with <span>SUNRISE</span></h1>
         <Button text="Get Started" />
         </div>
-        <div className="imgdiv">
+        <div className="imgdiv hero-media">
+          <div className="imgdiv1">
+
+          <img src={img3} alt="Hero" />
           <img src={img} alt="Hero" />
+
+          </div>
+          <div className="imgdiv2">
+          <img src={img4} alt="Hero" />
+
           <img src={img2} alt="Hero" />
+          </div>
         </div>
       </div>
       <div className="blog-section">

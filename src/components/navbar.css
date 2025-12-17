@@ -52,55 +52,73 @@
   display: flex;
   gap: 1.5rem;
   position: relative;
+  --outline-x: 0px;
+  --outline-y: 0px;
+  --outline-w: 220px;
+  --outline-h: 50px;
 }
 
-/* Nav item */
-.nav-item {
+/* Button */
+.btn {
   position: relative;
   padding: 0.5em 1.5em;
   color: #FAF9F6;
   cursor: pointer;
   font-family: 'Poppins', sans-serif;
   z-index: 1;
-  text-decoration: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.55rem;
+}
+
+.btn::before,
+.btn::after {
+  content: '';
+  width: 14px;
+  height: 2px;
+  border-radius: 999px;
+  background: #C9A227;
+  opacity: 0.55;
+  transform: translateY(1px);
 }
 
 /* Hover background */
-.nav-item:hover {
+.btn:hover {
   color: #C9A227;
+}
+
+.btn:hover::before,
+.btn:hover::after {
+  opacity: 1;
 }
 
 /* SVG outline */
 .outline {
   position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  width: calc(100% + 22px);
-  height: calc(100% + 18px);
+  left: 0;
   pointer-events: none;
+  top: 0;
+  width: var(--outline-w);
+  height: var(--outline-h);
+  transform: translate3d(var(--outline-x), var(--outline-y), 0);
+  transition: transform 0.35s ease, width 0.35s ease, height 0.35s ease;
 }
 
-/* Rectangle animation */
-.rect {
+/* Corner (half-enclose) animation */
+.corner {
   fill: transparent;
   stroke: #C9A227;
-  stroke-width: 4;
-  stroke-dasharray: 40 360;
-  stroke-dashoffset: 400;
-  transition: stroke-dashoffset 0.6s ease;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 60;
+  stroke-dashoffset: 60;
+  transition: stroke-dashoffset 0.55s ease;
 }
 
 /* Animate outline on hover */
-.nav-item:hover .rect {
+.nav-links:hover .corner {
   stroke-dashoffset: 0;
-}
-
-.nav-item:focus-visible {
-  outline: 3px solid rgba(201, 162, 39, 0.55);
-  outline-offset: 6px;
-  border-radius: 999px;
 }
