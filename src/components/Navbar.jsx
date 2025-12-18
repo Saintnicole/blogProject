@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import './navbar.css'
 export default function Navbar() {
     const linksRef = useRef(null);
@@ -51,6 +52,9 @@ export default function Navbar() {
               <div className="btn" onMouseEnter={(e) => moveOutlineTo(e.currentTarget)}>
                 Sign Up
               </div>
+                            <Link to="/dashboard" className="btn" onMouseEnter={(e) => moveOutlineTo(e.currentTarget)}>
+                Dashboard
+              </Link>
 
               <svg
                 className="outline"
