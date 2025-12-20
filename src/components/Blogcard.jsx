@@ -1,8 +1,13 @@
 import './blogcard.css';
+<<<<<<< HEAD
 import { Link } from 'react-router-dom';
 
 export default function BlogCard({
   id,
+=======
+
+export default function BlogCard({
+>>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
   image,
   category,
   title,
@@ -10,7 +15,10 @@ export default function BlogCard({
   date,
   excerpt,
   revealDelay = 0,
+<<<<<<< HEAD
   customLink,
+=======
+>>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
 }) {
   return (
     <article
@@ -32,9 +40,15 @@ export default function BlogCard({
 
         <p className="blog-excerpt">{excerpt}</p>
 
+<<<<<<< HEAD
         <Link to={customLink || `/post/${id}`} className="read-more-btn">
           Read More →
         </Link>
+=======
+        <button className="read-more-btn" type="button">
+          Read More →
+        </button>
+>>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
       </div>
     </article>
   );

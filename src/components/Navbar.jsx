@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+<<<<<<< HEAD
 import { Link, useNavigate } from 'react-router-dom';
 import './navbar.css'
 
@@ -11,6 +12,12 @@ export default function Navbar({ isLoggedIn = false }) {
       // Clear any auth tokens here if needed
       navigate('/login');
     };
+=======
+import './navbar.css'
+export default function Navbar() {
+    const linksRef = useRef(null);
+    const activeElRef = useRef(null);
+>>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
 
     const moveOutlineTo = (el) => {
       const links = linksRef.current;
@@ -23,8 +30,13 @@ export default function Navbar({ isLoggedIn = false }) {
       const padY = 14;
       const x = el.offsetLeft - padX;
       const y = el.offsetTop - padY;
+<<<<<<< HEAD
       const w = el.offsetWidth + padX * 2.5;
       const h = el.offsetHeight + padY * 2.3;
+=======
+      const w = el.offsetWidth + padX * 2;
+      const h = el.offsetHeight + padY * 2;
+>>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
 
       links.style.setProperty('--outline-x', `${x}px`);
       links.style.setProperty('--outline-y', `${y}px`);
@@ -53,6 +65,7 @@ export default function Navbar({ isLoggedIn = false }) {
             <h1 className="logo">Sunrise Blog</h1>
 
             <div className="nav-links" ref={linksRef}>
+<<<<<<< HEAD
               {!isLoggedIn ? (
                 <>
                   <Link to="/login" className="btn" onMouseEnter={(e) => moveOutlineTo(e.currentTarget)}>
@@ -86,6 +99,14 @@ export default function Navbar({ isLoggedIn = false }) {
                   <span>Logout</span>
                 </button>
               )}
+=======
+              <div className="btn" onMouseEnter={(e) => moveOutlineTo(e.currentTarget)}>
+                Login
+              </div>
+              <div className="btn" onMouseEnter={(e) => moveOutlineTo(e.currentTarget)}>
+                Sign Up
+              </div>
+>>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
 
               <svg
                 className="outline"
@@ -100,4 +121,8 @@ export default function Navbar({ isLoggedIn = false }) {
     </nav>
         
     )
+<<<<<<< HEAD
   }
+=======
+  }
+>>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
