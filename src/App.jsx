@@ -1,5 +1,4 @@
 
-<<<<<<< HEAD
 import React, { useState } from 'react';
 import './App.css'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
@@ -17,28 +16,17 @@ function App() {
   const addPost = (newPost) => {
     setPosts([newPost, ...posts]);
   };
-=======
-import './App.css'
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Landing from './pages/Landing.jsx'
-
-
-function App() {
->>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
 
   return (
     <>
       <Router>
         <Routes>
           <Route path="/" element={<Landing />} />
-<<<<<<< HEAD
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/home" element={<Home posts={posts} />} />
           <Route path="/create-post" element={<CreatePost addPost={addPost} />} />
           <Route path="/post/:id" element={<PostDetails posts={posts} />} />
-=======
->>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
         </Routes>
       </Router>
     </>

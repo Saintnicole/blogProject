@@ -16,11 +16,7 @@ export default function Landing() {
 
   return (
     <>
-<<<<<<< HEAD
       <Navbar isLoggedIn={false} />
-=======
-      <Navbar/>
->>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
       <div className="hero">
         <div className="hero-content">
         <h1 className='hero-heading'>Read and Publish with <span>SUNRISE</span></h1>
@@ -50,50 +46,34 @@ export default function Landing() {
        
         <div className="blog-cards">
           <BlogCard
-<<<<<<< HEAD
             id={1}
-=======
->>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
             image={ai}
             category="AI"
             title="The Rise of AI"
             author="John Doe"
             date="Jan 1, 2023"
             excerpt="Exploring the impact of AI on society."
-<<<<<<< HEAD
             customLink="/signup"
           />
           <BlogCard
             id={2}
-=======
-          />
-          <BlogCard
->>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
             image={gym}
             category="Fitness"
             title="Top 10 Gym Workouts"
             author="Jane Smith"
             date="Feb 15, 2023"
             excerpt="Get fit with these effective gym workouts."
-<<<<<<< HEAD
             customLink="/signup"
           />
           <BlogCard
             id={3}
-=======
-          />
-          <BlogCard
->>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
             image={car}
             category="Cars"
             title="The Future of Electric Cars"
             author="Mike Johnson"
             date="Mar 10, 2023"
             excerpt="How electric cars are changing the automotive industry."
-<<<<<<< HEAD
             customLink="/signup"
-=======
->>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b
           />
         </div>
       </div>
@@ -101,7 +81,3 @@ export default function Landing() {
     </>
   )
 }
-<<<<<<< HEAD
-=======
-
->>>>>>> 084234547440a1f75a96e6d1a50ea9675ea6a10b

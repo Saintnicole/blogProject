@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { GoogleLogin } from '@react-oauth/google';
 import * as jwt_decode from 'jwt-decode';
-import axios from 'axios'
 
 import { useNavigate, Link } from 'react-router-dom';
 import './Auth.css';
@@ -15,7 +14,7 @@ export default function Signup() {
   const handleGoogleSuccess = (credentialResponse) => {
     const user = jwt_decode(credentialResponse.credential);
     console.log('Google user info:', user);
-    navigate('/home'); // redirect after signup
+    navigate('/home');
   };
 
   const handleGoogleError = () => {
@@ -25,9 +24,6 @@ export default function Signup() {
   const handleSubmit = (e) => {
     e.preventDefault();
     console.log({ name, email, password });
-
-    axios.post('http://localhost:3001/signup', {name, email, password}).then(result => console.log(result)).catch(err => console.log(err))
-    // handle standard signup here
     navigate('/home');
   };
 

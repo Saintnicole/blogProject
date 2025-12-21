@@ -22,7 +22,6 @@ export default function Login() {
   const handleSubmit = (e) => {
     e.preventDefault();
     console.log({ email, password });
-    // handle standard login here
     navigate('/home');
   };
 
